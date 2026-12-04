@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hokkaido-trip-v5';
+const CACHE_NAME = 'hokkaido-trip-v6';
 const ASSETS = [
   './',
   './index.html',
